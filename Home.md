@@ -1,1 +1,7 @@
 Welcome to the norgu wiki!
+
+Probleeme rühmatööga
+
+Probleeme rühmatööga ei ole meil olnud.
+
+Plaani ei ole vaja muuta.
