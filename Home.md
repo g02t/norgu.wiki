@@ -1,6 +1,9 @@
 # WIKI
 
-Jagasime koormuse järgnevalt:
+Selle veebilehe eesmärk on tutvustada erinevaid Linuxi distributsioone ja spetsiifilisemalt tuua välja parimad distrod teatud olukordade jaoks. Meie uurisime siis parimaid distributsioone kasutajasõbralikkuse, serverite ja mängimise aspektist.
+
+
+Koormuse jagasime järgnevalt:
 
 
 Pealeht - kõik panustavad võrdselt
@@ -11,12 +14,3 @@ Serverite vaheleht - Tim
 
 Mängude vaheleht - Henry
 
-Welcome to the norgu wiki!
-
-Probleeme rühmatööga
-
-Probleeme rühmatööga ei ole meil olnud.
-
-Plaani ei ole vaja muuta.
-
-Takistusi ei ole esinenud.
